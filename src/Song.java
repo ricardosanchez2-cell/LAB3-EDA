@@ -25,4 +25,13 @@ public class Song {
     public int getYear() {return year;}
     public long getPlays() {return plays;}
 
+<<<<<<< HEAD
+=======
+
+    public int compareTo(Song key) {
+        // TODO Auto-generated method stub
+        throw new UnsupportedOperationException("Unimplemented method 'compareTo'");
+    }
+
+>>>>>>> bbfe695 (Primera subida de mis archivos de Java)
 }

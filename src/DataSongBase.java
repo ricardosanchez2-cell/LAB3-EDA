@@ -50,8 +50,12 @@ public class DataSongBase {
          }
          else
          {
+<<<<<<< HEAD
             Comparator<Song> comparator = (s1, s2) -> (s1.getPlays() < s2.getPlays()) ? -1 : ((s1.getPlays() == s2.getPlays()) ? 0 : 1);
             Insertion.sort(songs, comparator);
+=======
+           Insertion.sort(songs, Comparator.comparing(x->x.getPlays()));
+>>>>>>> bbfe695 (Primera subida de mis archivos de Java)
          }
       }
 
@@ -110,12 +114,22 @@ public class DataSongBase {
 
 
 
+<<<<<<< HEAD
+=======
+
+
+
+>>>>>>> bbfe695 (Primera subida de mis archivos de Java)
    public static void main(String[] args) 
    {
 
       DataSongBase c = new DataSongBase();
 
+<<<<<<< HEAD
       c.songs.add(new Song(3, "Beat it", "michale jackson", "Pop", 2019, 2000));
+=======
+      c.songs.add(new Song(3, "Beat it", "michael jackson", "Pop", 2019, 2000));
+>>>>>>> bbfe695 (Primera subida de mis archivos de Java)
       c.songs.add(new Song(1, "Maps", "maroon 5", "Pop", 2020, 1000));
       c.songs.add(new Song(9, "Mao", "Doja cat", "Electronic", 2025, 500));
 
@@ -131,7 +145,11 @@ public class DataSongBase {
       StdOut.println();
       StdOut.println();
       StdOut.println("---------------------------------------------");
+<<<<<<< HEAD
       StdOut.println("ORDENAMIENTOPOR CON INSERTION SORT por ID: ");
+=======
+      StdOut.println("ORDENAMIENTO POR CON INSERTION SORT por ID: ");
+>>>>>>> bbfe695 (Primera subida de mis archivos de Java)
 
       c.ordenarPorAlgoritmo("insertionSort", "year");
 
@@ -141,5 +159,18 @@ public class DataSongBase {
          StdOut.println("ID: " + s.getId() + ", Title: " + s.getTitle() + ", Artist: " + s.getArtist() + ", Genre: "
                + s.getGenre() + ", Year: " + s.getYear() + ", Plays: " + s.getPlays());
          }
+<<<<<<< HEAD
+=======
+
+      StdOut.println();
+      StdOut.println();
+      StdOut.println("---------------------------------------------");
+      StdOut.println("ORDENAMIENTO POR CON BinarySearch: ");
+      
+      
+     c.rank(c, "maroon 5");
+      
+    
+>>>>>>> bbfe695 (Primera subida de mis archivos de Java)
    }
 }
